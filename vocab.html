@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Vocabulary Table</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+        }
+        h1 {
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: white;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px 15px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        .read-row-icon {
+            cursor: pointer;
+            color: #28a745; 
+            margin-left: 5px;
+            font-size: 1.2em;
+            transition: color 0.2s;
+        }
+        .read-row-icon:hover {
+            color: #1e7e34;
+        }
+        .word-text {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Advanced Vocabulary</h1>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>English Word</th>
+                <th>Chinese Translation</th>
+                <th>Example</th>
+                <th>Explanation</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr id="row-0">
+                <td>
+                    <span id="eng-0" class="word-text">ephemeral</span>
+                    <i class="fas fa-volume-up read-row-icon" 
+                       onclick="speakRow('eng-0', 'zh-0', 'ex-0', 'nuance-0')"
+                       title="Click to read the whole row"></i>
+                </td>
+                <td>
+                    <span id="zh-0">短暂的，瞬息的</span>
+                    <br><small>(指持续时间很短)</small>
+                </td>
+                <td id="ex-0">The joy of the victory was ephemeral; a new challenge quickly emerged.</td>
+                <td><span id="nuance-0">Lasting for a very short time.</span></td>
+            </tr>
+            <tr id="row-1">
+                <td>
+                    <span id="eng-1" class="word-text">unflappable</span>
+                    <i class="fas fa-volume-up read-row-icon" 
+                       onclick="speakRow('eng-1', 'zh-1', 'ex-1', 'nuance-1')"
+                       title="Click to read the whole row"></i>
+                </td>
+                <td>
+                    <span id="zh-1"> the pilot remained completely unflappable."</span>
+                    <br><small>()</small>
+                </td>
+                <td id="ex-1">"Despite the sudden alarms</td>
+                <td><span id="nuance-1">Having or showing calmness in a crisis.</span></td>
+            </tr>
+            <tr id="row-2">
+                <td>
+                    <span id="eng-2" class="word-text">recalcitrant</span>
+                    <i class="fas fa-volume-up read-row-icon" 
+                       onclick="speakRow('eng-2', 'zh-2', 'ex-2', 'nuance-2')"
+                       title="Click to read the whole row"></i>
+                </td>
+                <td>
+                    <span id="zh-2">不服从的，顽抗的</span>
+                    <br><small>(指不听指挥或难以处理)</small>
+                </td>
+                <td id="ex-2">The recalcitrant AI refused to follow the system reboot command.</td>
+                <td><span id="nuance-2">Resisting authority or control; stubbornly disobedient.</span></td>
+            </tr>
+            <tr id="row-3">
+                <td>
+                    <span id="eng-3" class="word-text">sepulchral</span>
+                    <i class="fas fa-volume-up read-row-icon" 
+                       onclick="speakRow('eng-3', 'zh-3', 'ex-3', 'nuance-3')"
+                       title="Click to read the whole row"></i>
+                </td>
+                <td>
+                    <span id="zh-3">坟墓的，阴森的，低沉而阴郁的</span>
+                    <br><small>()</small>
+                </td>
+                <td id="ex-3">The ancient ruin had a sepulchral atmosphere that chilled them.</td>
+                <td><span id="nuance-3">Relating to a tomb or funeral; deep and gloomy.</span></td>
+            </tr>
+            <tr id="row-4">
+                <td>
+                    <span id="eng-4" class="word-text">presage</span>
+                    <i class="fas fa-volume-up read-row-icon" 
+                       onclick="speakRow('eng-4', 'zh-4', 'ex-4', 'nuance-4')"
+                       title="Click to read the whole row"></i>
+                </td>
+                <td>
+                    <span id="zh-4">预示，预兆</span>
+                    <br><small>(指成为某种事件的征兆)</small>
+                </td>
+                <td id="ex-4">The dark clouds seemed to presage a terrible storm.</td>
+                <td><span id="nuance-4">To be a sign or warning that (something) will happen.</span></td>
+            </tr>
+            <tr id="row-5">
+                <td>
+                    <span id="eng-5" class="word-text">anomalous</span>
+                    <i class="fas fa-volume-up read-row-icon" 
+                       onclick="speakRow('eng-5', 'zh-5', 'ex-5', 'nuance-5')"
+                       title="Click to read the whole row"></i>
+                </td>
+                <td>
+                    <span id="zh-5"> or expected."</span>
+                    <br><small>()</small>
+                </td>
+                <td id="ex-5"> normal</td>
+                <td><span id="nuance-5">"Deviating from what is standard</span></td>
+            </tr>
+            <tr id="row-6">
+                <td>
+                    <span id="eng-6" class="word-text">attenuated</span>
+                    <i class="fas fa-volume-up read-row-icon" 
+                       onclick="speakRow('eng-6', 'zh-6', 'ex-6', 'nuance-6')"
+                       title="Click to read the whole row"></i>
+                </td>
+                <td>
+                    <span id="zh-6"> or value of something."</span>
+                    <br><small>()</small>
+                </td>
+                <td id="ex-6"> effect</td>
+                <td><span id="nuance-6">"To reduce the force</span></td>
+            </tr>
+            <tr id="row-7">
+                <td>
+                    <span id="eng-7" class="word-text">ennui</span>
+                    <i class="fas fa-volume-up read-row-icon" 
+                       onclick="speakRow('eng-7', 'zh-7', 'ex-7', 'nuance-7')"
+                       title="Click to read the whole row"></i>
+                </td>
+                <td>
+                    <span id="zh-7">倦怠，无聊</span>
+                    <br><small>(指因缺乏刺激或事情做而产生的厌倦感)</small>
+                </td>
+                <td id="ex-7">The endless journey through empty space caused a wave of ennui.</td>
+                <td><span id="nuance-7">A feeling of listlessness and dissatisfaction arising from a lack of occupation or excitement; boredom.</span></td>
+            </tr>
+            <tr id="row-8">
+                <td>
+                    <span id="eng-8" class="word-text">lucrative</span>
+                    <i class="fas fa-volume-up read-row-icon" 
+                       onclick="speakRow('eng-8', 'zh-8', 'ex-8', 'nuance-8')"
+                       title="Click to read the whole row"></i>
+                </td>
+                <td>
+                    <span id="zh-8"> promising a massive financial return."</span>
+                    <br><small>()</small>
+                </td>
+                <td id="ex-8">"The contract was highly lucrative</td>
+                <td><span id="nuance-8">Producing a great deal of profit.</span></td>
+            </tr>
+            <tr id="row-9">
+                <td>
+                    <span id="eng-9" class="word-text">futile</span>
+                    <i class="fas fa-volume-up read-row-icon" 
+                       onclick="speakRow('eng-9', 'zh-9', 'ex-9', 'nuance-9')"
+                       title="Click to read the whole row"></i>
+                </td>
+                <td>
+                    <span id="zh-9">徒劳的，无效的</span>
+                    <br><small>(指没有成功的希望或结果)</small>
+                </td>
+                <td id="ex-9">Their efforts to repair the core proved futile without the right tools.</td>
+                <td><span id="nuance-9">Incapable of producing any useful result; pointless.</span></td>
+            </tr>
+            <tr id="row-10">
+                <td>
+                    <span id="eng-10" class="word-text">premonition</span>
+                    <i class="fas fa-volume-up read-row-icon" 
+                       onclick="speakRow('eng-10', 'zh-10', 'ex-10', 'nuance-10')"
+                       title="Click to read the whole row"></i>
+                </td>
+                <td>
+                    <span id="zh-10">She ignored the unsettling premonition and proceeded with the mission.</span>
+                    <br><small>()</small>
+                </td>
+                <td id="ex-10"> especially something unpleasant."</td>
+                <td><span id="nuance-10">"A strong feeling that something is about to happen</span></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script>
+        // Check for Web Speech API support
+        if (!('speechSynthesis' in window)) {
+            alert('Your browser does not support Web Speech API. Audio functionality will not work.');
+        }
+
+        const synth = window.speechSynthesis;
+        let speechQueue = [];
+        let isSpeaking = false;
+
+        // Function to add an utterance to the queue and manage playback
+        function speakInQueue(text, lang, rate) {
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = lang; 
+            utterance.rate = rate;
+            
+            utterance.onend = () => {
+                // When one utterance finishes, start the next one in the queue
+                speechQueue.shift();
+                if (speechQueue.length > 0) {
+                    synth.speak(speechQueue[0]);
+                } else {
+                    isSpeaking = false;
+                }
+            };
+            
+            speechQueue.push(utterance);
+            
+            // If the queue was empty, start speaking the first item
+            if (speechQueue.length === 1 && !isSpeaking) {
+                isSpeaking = true;
+                synth.speak(speechQueue[0]);
+            }
+        }
+
+        // Main function to read the entire row content
+        function speakRow(engId, zhId, exId, nuanceId) {
+            // Cancel any current speaking session
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            speechQueue = [];
+            isSpeaking = false;
+
+            const engText = document.getElementById(engId).textContent.trim();
+            const zhTextFull = document.getElementById(zhId).textContent.trim();
+            const exampleText = document.getElementById(exId).textContent.trim();
+            const nuanceText = document.getElementById(nuanceId).textContent.trim();
+            
+            // 1. English Word
+            speakInQueue(engText, 'en-US', 1.0);
+            
+            // 2. Chinese Translation
+            const zhTextOnly = zhTextFull.replace(/[^一-鿿]/g, '');
+            if (zhTextOnly) {
+                // Add a small pause utterance (silence) before the Chinese
+                speakInQueue(" ... ", 'en-US', 1.0);
+                speakInQueue(zhTextOnly, 'zh-CN', 0.85); 
+            }
+
+            // 3. Example Sentence
+            if (exampleText) {
+                // Read a short phrase to introduce the example
+                speakInQueue(" . . . For example: ", 'en-US', 1.0); 
+                speakInQueue(exampleText, 'en-US', 1.0); 
+            }
+
+            // 4. Explanation
+            if (nuanceText) {
+                // Add a small pause utterance (silence) before the explanation
+                speakInQueue(". ", 'en-US', 1.0); 
+                speakInQueue(nuanceText, 'en-US', 0.95); 
+            }
+        }
+    </script>
+</body>
+</html>
